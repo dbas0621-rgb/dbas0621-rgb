@@ -1,16 +1,14 @@
-## Hi there 👋
+# 안녕하세요, dbas0621-rgb입니다 👋
 
-<!--
-**dbas0621-rgb/dbas0621-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+SSAFY 16기에서 JavaScript와 Vue로 웹 프로젝트를 만들고, Python으로 알고리즘을 공부합니다.
 
-Here are some ideas to get you started:
+## 웹 프로젝트에서 다룬 것
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **데이터를 화면으로** · 조건에 맞는 데이터를 검색하고, 비용을 차트로 비교하는 화면을 팀으로 만들었습니다.
+- **사용자 흐름과 화면 상태** · 즐겨찾기, 상세보기 모달, 페이지 이동을 맡았습니다. 마지막 즐겨찾기를 해제하면 전체 목록으로 돌아가도록 구현했습니다.
+
+## 🐍 알고리즘 스터디
+
+**[SSAFYPYTHON →](https://github.com/dbas0621-rgb/SSAFYPYTHON)**
+
+동기들과 SWEA D2–D4 문제를 풀고, Pull Request로 풀이를 공유하며 서로의 접근법을 비교합니다.
